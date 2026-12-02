@@ -1,0 +1,21 @@
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+
+public class fireexpand : MonoBehaviour
+{
+    // Start is called before the first frame update
+    void Start()
+    {
+        transform.localScale = new Vector3(0.5f,0.5f,0.5f);
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+        if(Nukefall.NUKED == true)
+        transform.localScale = new Vector3(transform.localScale.x+0.6f,transform.localScale.y+0.6f,transform.localScale.z+0.6f);
+        else
+        transform.localScale = new Vector3(0.5f,0.5f,0.5f);
+    }
+}

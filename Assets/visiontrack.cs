@@ -7,7 +7,7 @@ public class visiontrack : MonoBehaviour
     // Start is called before the first frame update
     void Start()
     {
-        gameObject.transform.position = new Vector3(0,1,-10);
+        gameObject.transform.position = new Vector3(0,1,-20);
     }
 
     // Update is called once per frame
@@ -15,7 +15,16 @@ public class visiontrack : MonoBehaviour
     {
         if(Nukecodes.worldend == true)
         {
-            gameObject.transform.position = new Vector3(61.6f,1,-10);
+            if(Nukefall.losescreen == true)
+            {
+                gameObject.transform.position = new Vector3(200.42f,1,-20);
+            }
+            else
+            gameObject.transform.position = new Vector3(61.6f,1,-20);
+        }
+        else
+        {
+            gameObject.transform.position = new Vector3(0,1,-20);
         }
     }
 }

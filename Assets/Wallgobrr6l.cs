@@ -1,0 +1,49 @@
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+using UnityEngine.InputSystem;
+public class Wallgobrr6l : MonoBehaviour
+{
+    private float brickslide = 0;
+    // Start is called before the first frame update
+    void Start()
+    {
+        gameObject.transform.position = new Vector3(-34.09f,3.55f,-0.75f);
+    }
+void OnMouseOver() {
+    Mouse.current.WarpCursorPosition(new Vector2(Floor.MouseX+20f,Floor.MouseY));
+}
+void OnMouseExit()
+    {
+        if(Floor.MouseX <= brickslide-19.5f)
+        {
+            Mouse.current.WarpCursorPosition(new Vector2(brickslide-19.5f,Floor.MouseY));
+        }
+    }
+    // Update is called once per frame
+    void Update()
+    {
+        brickslide = gameObject.transform.position.x;
+        if(heatmaker.Heat >= 1)
+        {
+            if(brickslide <= 0.17)
+            {
+               gameObject.transform.position = new Vector3(brickslide+0.2f,3.55f,-0.75f);
+            }
+            else
+            {
+                gameObject.transform.position = new Vector3(-34.09f,3.55f,-0.75f);
+            }
+        }
+        else
+        {
+            gameObject.transform.position = new Vector3(-34.09f,3.55f,-0.75f);
+        }
+        if(Wallgobrr1l.disablewall == 6)
+        {
+            gameObject.transform.position = new Vector3(gameObject.transform.position.x,3.55f,-99.75f);
+        }
+        else
+        gameObject.transform.position = new Vector3(gameObject.transform.position.x,3.55f,-0.75f);
+    }
+}
