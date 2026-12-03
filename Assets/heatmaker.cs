@@ -28,6 +28,21 @@ public class heatmaker : MonoBehaviour
             {
                 if(Flamesrising < -35)
                 {
+                    if(Flamesrising <= -107.1019)
+                    {
+                        if(Flamesrising <= -112)
+                        {
+                            if(Flamesrising <= -216.3086)
+                            {
+                                heatmaker.Heat = 3f;
+                            }
+                            else
+                            heatmaker.Heat = 2.1f;
+                        }
+                        else
+                            heatmaker.Heat = 2f;
+                    }
+                    else
                    heatmaker.Heat = 1.1f; 
                 }
                 else

@@ -19,6 +19,9 @@ void OnMouseOver() {
         Nukefall.NUKED = false;
         heatmaker.Heat = 0;
         A1.Autoclick = false;
+        heatmaker.quipheat = 0;
+        Pushbacker.appRoach = 70;
+        Pushbackel.appLoach = -70;
     }
 }
 private void OnMouseExit()
