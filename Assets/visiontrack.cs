@@ -13,6 +13,11 @@ public class visiontrack : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+        if(lookbeforewin.truewin == true)
+        {
+            gameObject.transform.position = new Vector3(624.4f,-8,-20);
+        }
+        else{
         if(Nukecodes.worldend == true)
         {
             if(Nukefall.losescreen == true)
@@ -25,6 +30,7 @@ public class visiontrack : MonoBehaviour
         else
         {
             gameObject.transform.position = new Vector3(0,1,-20);
+        }
         }
     }
 }

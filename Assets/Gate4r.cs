@@ -50,5 +50,9 @@ void OnMouseExit()
         }
         else
         gameObject.transform.position = new Vector3(gameObject.transform.position.x,gameObject.transform.position.y,-99.75f);
+        if(heatmaker.Heat >= 5)
+        {
+            brickslide = -999;
+        }
     }
 }

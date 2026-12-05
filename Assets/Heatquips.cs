@@ -24,6 +24,16 @@ public class Heatquips : MonoBehaviour
                 {
                     if(heatmaker.Heat >= 3f)
                         {
+                            if(heatmaker.Heat >= 4f)
+                            {
+                                if(heatmaker.Heat >= 5f)
+                                {
+                                    GetComponent<TextMeshPro>().text = "All you had to do was snap the cable, how could you fail at this? There was no pressure left.."; 
+                                }
+                                else
+                               GetComponent<TextMeshPro>().text = "You are so close to being able save humanity just hold on a little longer"; 
+                            }
+                            else
                             GetComponent<TextMeshPro>().text = "Spam clicking the yellow button sends the wall back, make sure to not let the wall get on screen or everything gets harder";
                         }
                         else

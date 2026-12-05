@@ -4,7 +4,8 @@ using UnityEngine;
 using UnityEngine.InputSystem;
 public class Wallgobrr1ll : MonoBehaviour
 {
-    private float brickslide = 0;
+    public static bool butonchange = false;
+    public static float brickslide = 0;
     public static int disablewal = 0;
     // Start is called before the first frame update
     void Start()
@@ -17,25 +18,27 @@ void OnMouseOver() {
 }
 void OnMouseExit()
     {
-        if(Floor.MouseX <= brickslide-19.5f)
+        if(Floor.MouseX <= Wallgobrr1ll.brickslide-19.5f)
         {
-            Mouse.current.WarpCursorPosition(new Vector2(brickslide-19.5f,Floor.MouseY));
+            Mouse.current.WarpCursorPosition(new Vector2(Wallgobrr1ll.brickslide-19.5f,Floor.MouseY));
         }
     }
     // Update is called once per frame
     void Update()
     {
-        brickslide = gameObject.transform.position.x;
+        Wallgobrr1ll.brickslide = gameObject.transform.position.x;
         if(heatmaker.Heat >= 1.1)
         {
-            if(brickslide <= 0.17)
+            if(Wallgobrr1ll.brickslide <= 0.17)
             {
-               gameObject.transform.position = new Vector3(brickslide+0.2f,gameObject.transform.position.y,-0.75f);
+               gameObject.transform.position = new Vector3(Wallgobrr1ll.brickslide+0.2f,gameObject.transform.position.y,-0.75f);
+               Wallgobrr1ll.butonchange = false;
             }
             else
             {
                 gameObject.transform.position = new Vector3(-34.09f,gameObject.transform.position.y,-0.75f);
                 Wallgobrr1ll.disablewal = Random.Range(1,7); 
+                Wallgobrr1ll.butonchange = true;
             }
         }
         else
@@ -48,5 +51,13 @@ void OnMouseExit()
         }
         else
         gameObject.transform.position = new Vector3(gameObject.transform.position.x,gameObject.transform.position.y,-0.75f);
+        if(heatmaker.Heat >= 5)
+        {
+            brickslide = -999;
+        }
+        if(heatmaker.Heat >= 5)
+            {
+               gameObject.transform.position = new Vector3(gameObject.transform.position.x,gameObject.transform.position.y,-99.75f); 
+            }
     }
 }

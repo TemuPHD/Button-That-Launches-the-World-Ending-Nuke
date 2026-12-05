@@ -17,6 +17,11 @@ void OnMouseOver() {
     {
         if(heatmaker.Heat >= 3)
         {
+            if(heatmaker.Heat >= 5)
+            {
+                gameObject.transform.position = new Vector3(-996.5f,0.4528618f,gameObject.transform.position.z);
+            }
+            else
             gameObject.transform.position = new Vector3(Pushbacker.appRoach,0,gameObject.transform.position.z);
         }
         else

@@ -22,6 +22,9 @@ void OnMouseOver() {
         heatmaker.quipheat = 0;
         Pushbacker.appRoach = 70;
         Pushbackel.appLoach = -70;
+        cable.win = false;
+        lookbeforewin.truewin = false;
+        buttonholder.audiolock = false;
     }
 }
 private void OnMouseExit()

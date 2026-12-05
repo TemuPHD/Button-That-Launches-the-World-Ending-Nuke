@@ -23,6 +23,7 @@ void OnMouseOver() {
                 appLoach = appLoach-1;
                 Pushbacker.appRoach = Pushbacker.appRoach+1;
                 holdprev = true;
+                Nukecodes.goleft = true;
             }
     }
         else
@@ -39,12 +40,28 @@ private void OnMouseExit()
     {
         if(heatmaker.Heat >= 3)
         {
-            gameObject.transform.position = new Vector3(-6.5f,0.4528618f,gameObject.transform.position.z);
+            if(heatmaker.Heat >= 4)
+            {
+                if(heatmaker.Heat >= 5)
+                {
+                    gameObject.transform.position = new Vector3(-996.5f,0.4528618f,gameObject.transform.position.z);
+                }
+                else{
+                gameObject.transform.position = new Vector3(gameObject.transform.position.x-0.01f,0.4528618f,gameObject.transform.position.z);
             appLoach = appLoach+0.03f;
+                }
+            }
+            else
+            {
+               gameObject.transform.position = new Vector3(-6.5f,0.4528618f,gameObject.transform.position.z);
+            appLoach = appLoach+0.03f; 
+            }
+            
         }
         else
         {
             gameObject.transform.position = new Vector3(-996.5f,0.4528618f,gameObject.transform.position.z);
         }
+        
     }
 }
