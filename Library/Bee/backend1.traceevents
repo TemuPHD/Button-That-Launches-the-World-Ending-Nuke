@@ -1,0 +1,598 @@
+{ "cat":"", "pid":12345, "tid":0, "ts":0, "ph":"M", "name":"process_name", "args": { "name":"bee_backend" } }
+,{ "pid":12345, "tid":0, "ts":1796512472029658, "dur":290, "ph":"X", "name": "IPC_Client_InitializeAndConnectToParent",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1796512472030142, "dur":4717, "ph":"X", "name": "DriverInitData",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1796512472034895, "dur":544, "ph":"X", "name": "RemoveStaleOutputs",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1796512472035563, "dur":331, "ph":"X", "name": "BuildQueueInit",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1796512472035957, "dur":147, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"Player" }}
+,{ "pid":12345, "tid":0, "ts":1796512472036120, "dur":113, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/globalgamemanagers" }}
+,{ "pid":12345, "tid":0, "ts":1796512472036237, "dur":113, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/globalgamemanagers.assets" }}
+,{ "pid":12345, "tid":0, "ts":1796512472036354, "dur":113, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/globalgamemanagers.assets.resS" }}
+,{ "pid":12345, "tid":0, "ts":1796512472036471, "dur":182, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/level0" }}
+,{ "pid":12345, "tid":0, "ts":1796512472036659, "dur":113, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/level0.resS" }}
+,{ "pid":12345, "tid":0, "ts":1796512472036776, "dur":115, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/resources.assets" }}
+,{ "pid":12345, "tid":0, "ts":1796512472036895, "dur":387, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/resources.assets.resS" }}
+,{ "pid":12345, "tid":0, "ts":1796512472037288, "dur":117, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Resources/unity_builtin_extra" }}
+,{ "pid":12345, "tid":0, "ts":1796512472037409, "dur":353, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/RuntimeInitializeOnLoads.json" }}
+,{ "pid":12345, "tid":0, "ts":1796512472037768, "dur":123, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/ScriptingAssemblies.json" }}
+,{ "pid":12345, "tid":0, "ts":1796512472037897, "dur":114, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/sharedassets0.assets" }}
+,{ "pid":12345, "tid":0, "ts":1796512472038016, "dur":117, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/sharedassets0.assets.resS" }}
+,{ "pid":12345, "tid":0, "ts":1796512472038138, "dur":112, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/sharedassets0.resource" }}
+,{ "pid":12345, "tid":0, "ts":1796512472038254, "dur":642, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/boot.config" }}
+,{ "pid":12345, "tid":0, "ts":1796512472038939, "dur":318, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"AddBootConfigGUID Library/Bee/artifacts/WinPlayerBuildProgram/boot.config" }}
+,{ "pid":12345, "tid":0, "ts":1796512472039424, "dur":119, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"WriteText Library/Bee/artifacts/csharpactions/boot.config_tyr4.info" }}
+,{ "pid":12345, "tid":0, "ts":1796512472039584, "dur":319, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Plugins/x86_64/libonigwrap.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472039935, "dur":288, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.AIModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472040229, "dur":301, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.ARModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472040536, "dur":593, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.AccessibilityModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472041136, "dur":183, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.AndroidJNIModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472041324, "dur":115, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.AnimationModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472041444, "dur":128, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.AssetBundleModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472041577, "dur":131, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.AudioModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472041714, "dur":136, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.ClothModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472041856, "dur":118, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.ClusterInputModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472041979, "dur":155, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.ClusterRendererModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472042148, "dur":112, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.ContentLoadModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472042264, "dur":111, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.CoreModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472042379, "dur":115, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.CrashReportingModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472042571, "dur":198, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.DSPGraphModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472042775, "dur":253, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.DirectorModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472043052, "dur":161, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.GIModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472043218, "dur":115, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.GameCenterModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472043337, "dur":116, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.GridModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472043457, "dur":127, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.HotReloadModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472043590, "dur":111, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.IMGUIModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472043706, "dur":120, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.ImageConversionModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472043831, "dur":114, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.InputLegacyModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472043949, "dur":113, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.InputModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472044066, "dur":116, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.JSONSerializeModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472044186, "dur":137, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.LocalizationModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472044328, "dur":114, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.NVIDIAModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472044447, "dur":156, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.ParticleSystemModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472044666, "dur":198, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.PerformanceReportingModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472044870, "dur":142, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.Physics2DModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472045017, "dur":120, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.PhysicsModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472045141, "dur":116, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.ProfilerModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472045261, "dur":115, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.PropertiesModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472045381, "dur":116, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472045501, "dur":118, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.ScreenCaptureModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472045623, "dur":116, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.SharedInternalsModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472045754, "dur":122, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.SpriteMaskModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472045882, "dur":115, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.SpriteShapeModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472046002, "dur":113, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.StreamingModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472046119, "dur":118, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.SubstanceModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472046244, "dur":555, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.SubsystemsModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472046851, "dur":308, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.TLSModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472047191, "dur":233, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.TerrainModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472047546, "dur":264, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.TerrainPhysicsModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472047816, "dur":4336, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.TextCoreFontEngineModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472052198, "dur":1036, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.TextCoreTextEngineModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472053352, "dur":1403, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.TextRenderingModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472054884, "dur":2026, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.TilemapModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472056918, "dur":1729, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.UIElementsModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472058655, "dur":785, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.UIModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472059462, "dur":794, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.UmbraModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472060264, "dur":267, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.UnityAnalyticsCommonModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472060549, "dur":190, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.UnityAnalyticsModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472060745, "dur":203, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.UnityConnectModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472060953, "dur":110, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.UnityCurlModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472061068, "dur":120, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.UnityTestProtocolModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472061193, "dur":111, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.UnityWebRequestAssetBundleModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472061308, "dur":155, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.UnityWebRequestAudioModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472061499, "dur":140, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.UnityWebRequestModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472061645, "dur":112, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.UnityWebRequestTextureModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472061771, "dur":113, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.UnityWebRequestWWWModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472061888, "dur":112, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.VFXModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472062004, "dur":142, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.VRModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472062152, "dur":127, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.VehiclesModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472062285, "dur":160, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.VideoModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472062451, "dur":216, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.VirtualTexturingModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472062673, "dur":115, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.WindModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472062792, "dur":111, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.XRModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472062912, "dur":985, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472063951, "dur":607, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/Assembly-CSharp.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472064594, "dur":1291, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/Unity.Timeline.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472065894, "dur":1347, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/Unity.InputSystem.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472067284, "dur":143, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/Unity.InputSystem.ForUI.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472067575, "dur":331, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.UI.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472067913, "dur":710, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/Unity.TextMeshPro.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472068629, "dur":604, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/Unity.VisualScripting.Core.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472069239, "dur":376, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/Unity.VisualScripting.State.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472069621, "dur":497, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/Unity.VisualScripting.Flow.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472070124, "dur":777, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/Unity.VisualScripting.Antlr3.Runtime.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472070907, "dur":478, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/netstandard.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472071411, "dur":145, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/Mono.Security.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472071561, "dur":114, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/System.ComponentModel.Composition.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472071679, "dur":263, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/System.Configuration.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472071948, "dur":376, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/System.Core.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472072330, "dur":117, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/System.Data.DataSetExtensions.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472072451, "dur":154, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/System.Data.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472072620, "dur":124, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/System.Drawing.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472072750, "dur":114, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/System.EnterpriseServices.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472072903, "dur":115, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/System.IO.Compression.FileSystem.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472073027, "dur":117, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/System.IO.Compression.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472073148, "dur":131, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/System.Net.Http.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472073284, "dur":119, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/System.Numerics.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472073407, "dur":119, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/System.Runtime.Serialization.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472073530, "dur":125, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/System.Security.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472073661, "dur":146, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/System.ServiceModel.Internals.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472073813, "dur":175, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/System.Transactions.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472073993, "dur":117, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/System.Xml.Linq.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472074115, "dur":122, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/System.Xml.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472074241, "dur":113, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/System.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472074358, "dur":128, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/mscorlib.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472074492, "dur":236, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/app.info" }}
+,{ "pid":12345, "tid":0, "ts":1796512472074733, "dur":129, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"WriteText Library/Bee/artifacts/WinPlayerBuildProgram/Data/app.info" }}
+,{ "pid":12345, "tid":0, "ts":1796512472074867, "dur":116, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Resources/unity default resources" }}
+,{ "pid":12345, "tid":0, "ts":1796512472075063, "dur":152, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke.exe" }}
+,{ "pid":12345, "tid":0, "ts":1796512472075221, "dur":112, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/MonoBleedingEdge/EmbedRuntime/mono-2.0-bdwgc.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472075337, "dur":1602, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/MonoBleedingEdge/EmbedRuntime/MonoPosixHelper.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472076950, "dur":676, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/MonoBleedingEdge/etc/mono/2.0/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":0, "ts":1796512472077645, "dur":109, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/MonoBleedingEdge/etc/mono/2.0/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":0, "ts":1796512472077758, "dur":1207, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/MonoBleedingEdge/etc/mono/2.0/machine.config" }}
+,{ "pid":12345, "tid":0, "ts":1796512472078972, "dur":3976, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/MonoBleedingEdge/etc/mono/2.0/settings.map" }}
+,{ "pid":12345, "tid":0, "ts":1796512472082956, "dur":838, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/MonoBleedingEdge/etc/mono/2.0/web.config" }}
+,{ "pid":12345, "tid":0, "ts":1796512472083828, "dur":749, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/MonoBleedingEdge/etc/mono/4.0/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":0, "ts":1796512472084626, "dur":586, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/MonoBleedingEdge/etc/mono/4.0/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":0, "ts":1796512472085280, "dur":1163, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/MonoBleedingEdge/etc/mono/4.0/machine.config" }}
+,{ "pid":12345, "tid":0, "ts":1796512472086448, "dur":610, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/MonoBleedingEdge/etc/mono/4.0/settings.map" }}
+,{ "pid":12345, "tid":0, "ts":1796512472087104, "dur":976, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/MonoBleedingEdge/etc/mono/4.0/web.config" }}
+,{ "pid":12345, "tid":0, "ts":1796512472088138, "dur":1994, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/MonoBleedingEdge/etc/mono/4.5/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":0, "ts":1796512472090139, "dur":248, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/MonoBleedingEdge/etc/mono/4.5/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":0, "ts":1796512472090393, "dur":187, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/MonoBleedingEdge/etc/mono/4.5/machine.config" }}
+,{ "pid":12345, "tid":0, "ts":1796512472090584, "dur":271, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/MonoBleedingEdge/etc/mono/4.5/settings.map" }}
+,{ "pid":12345, "tid":0, "ts":1796512472090930, "dur":247, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/MonoBleedingEdge/etc/mono/4.5/web.config" }}
+,{ "pid":12345, "tid":0, "ts":1796512472091182, "dur":270, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/MonoBleedingEdge/etc/mono/browscap.ini" }}
+,{ "pid":12345, "tid":0, "ts":1796512472091457, "dur":384, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/MonoBleedingEdge/etc/mono/config" }}
+,{ "pid":12345, "tid":0, "ts":1796512472091846, "dur":163, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/MonoBleedingEdge/etc/mono/mconfig/config.xml" }}
+,{ "pid":12345, "tid":0, "ts":1796512472092015, "dur":129, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/UnityCrashHandler64.exe" }}
+,{ "pid":12345, "tid":0, "ts":1796512472092149, "dur":115, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/UnityPlayer.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796512472035940, "dur":56325, "ph":"X", "name": "EnqueueRequestedNodes",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1796512472092267, "dur":609012, "ph":"X", "name": "WaitForBuildFinished", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1796512472701516, "dur":3091, "ph":"X", "name": "Tundra",  "args": { "detail":"Write AllBuiltNodes" }}
+,{ "pid":12345, "tid":1, "ts":1796512472041998, "dur":50379, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796512472092386, "dur":1797, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796512472095457, "dur":2118, "ph":"X", "name": "File",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.22f1\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\mono\\Managed\\UnityEngine.GridModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1796512472094184, "dur":3697, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796512472097881, "dur":8521, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796512472106440, "dur":231, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.22f1\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\win64_player_nondevelopment_mono\\MonoBleedingEdge\\etc\\mono\\mconfig\\config.xml" }}
+,{ "pid":12345, "tid":1, "ts":1796512472106403, "dur":270, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/MonoBleedingEdge/etc/mono/mconfig/config.xml" }}
+,{ "pid":12345, "tid":1, "ts":1796512472106673, "dur":55, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796512472173998, "dur":228, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796512472171290, "dur":3047, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/MonoBleedingEdge/etc/mono/mconfig/config.xml" }}
+,{ "pid":12345, "tid":1, "ts":1796512472174424, "dur":123, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/MonoBleedingEdge/etc/mono/browscap.ini" }}
+,{ "pid":12345, "tid":1, "ts":1796512472174548, "dur":67, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796512472174627, "dur":217, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796512472190118, "dur":511, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796512472174850, "dur":15792, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/MonoBleedingEdge/etc/mono/browscap.ini" }}
+,{ "pid":12345, "tid":1, "ts":1796512472190736, "dur":139, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/MonoBleedingEdge/etc/mono/4.5/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":1, "ts":1796512472190876, "dur":16278, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796512472207574, "dur":2530, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796512472212171, "dur":222, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796512472210850, "dur":1559, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/MonoBleedingEdge/etc/mono/4.5/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":1, "ts":1796512472212565, "dur":138, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/MonoBleedingEdge/etc/mono/4.0/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":1, "ts":1796512472212704, "dur":62, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796512472212776, "dur":112, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796512472215489, "dur":1327, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/MonoBleedingEdge/etc/mono/4.0/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":1, "ts":1796512472216931, "dur":134, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.22f1\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\win64_player_nondevelopment_mono\\MonoBleedingEdge\\etc\\mono\\2.0\\machine.config" }}
+,{ "pid":12345, "tid":1, "ts":1796512472216929, "dur":137, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/MonoBleedingEdge/etc/mono/2.0/machine.config" }}
+,{ "pid":12345, "tid":1, "ts":1796512472217505, "dur":2638, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/MonoBleedingEdge/etc/mono/2.0/machine.config" }}
+,{ "pid":12345, "tid":1, "ts":1796512472220229, "dur":141, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/MonoBleedingEdge/etc/mono/2.0/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":1, "ts":1796512472220372, "dur":56, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796512472220437, "dur":183, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796512472222710, "dur":210, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796512472221226, "dur":1744, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/MonoBleedingEdge/etc/mono/2.0/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":1, "ts":1796512472223117, "dur":131, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.22f1\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\win64_player_nondevelopment_mono\\MonoBleedingEdge\\EmbedRuntime\\MonoPosixHelper.dll" }}
+,{ "pid":12345, "tid":1, "ts":1796512472223114, "dur":135, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/MonoBleedingEdge/EmbedRuntime/MonoPosixHelper.dll" }}
+,{ "pid":12345, "tid":1, "ts":1796512472223250, "dur":55, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796512472223750, "dur":2002, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/MonoBleedingEdge/EmbedRuntime/MonoPosixHelper.dll" }}
+,{ "pid":12345, "tid":1, "ts":1796512472225856, "dur":131, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.22f1\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\win64_player_nondevelopment_mono\\MonoBleedingEdge\\EmbedRuntime\\mono-2.0-bdwgc.dll" }}
+,{ "pid":12345, "tid":1, "ts":1796512472225853, "dur":135, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/MonoBleedingEdge/EmbedRuntime/mono-2.0-bdwgc.dll" }}
+,{ "pid":12345, "tid":1, "ts":1796512472234145, "dur":90, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796512472226203, "dur":8049, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/MonoBleedingEdge/EmbedRuntime/mono-2.0-bdwgc.dll" }}
+,{ "pid":12345, "tid":1, "ts":1796512472234399, "dur":77, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Temp\\StagingArea\\WindowsPlayer.exe" }}
+,{ "pid":12345, "tid":1, "ts":1796512472234398, "dur":80, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke.exe" }}
+,{ "pid":12345, "tid":1, "ts":1796512472234479, "dur":105, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796512472234622, "dur":216, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796512472234843, "dur":2773, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke.exe" }}
+,{ "pid":12345, "tid":1, "ts":1796512472237761, "dur":126, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Resources/unity default resources" }}
+,{ "pid":12345, "tid":1, "ts":1796512472237888, "dur":56, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796512472238965, "dur":2780, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Resources/unity default resources" }}
+,{ "pid":12345, "tid":1, "ts":1796512472241846, "dur":85, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796512472247467, "dur":18453, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796512472242528, "dur":23406, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/mscorlib.dll" }}
+,{ "pid":12345, "tid":1, "ts":1796512472266248, "dur":215, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796512472274370, "dur":315, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796512472266468, "dur":8321, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/System.Xml.dll" }}
+,{ "pid":12345, "tid":1, "ts":1796512472274961, "dur":121, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796512472277700, "dur":203, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796512472275088, "dur":2909, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/System.Xml.Linq.dll" }}
+,{ "pid":12345, "tid":1, "ts":1796512472302054, "dur":50, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796512472278162, "dur":23959, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/System.ServiceModel.Internals.dll" }}
+,{ "pid":12345, "tid":1, "ts":1796512472302196, "dur":63, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/System.Configuration.dll" }}
+,{ "pid":12345, "tid":1, "ts":1796512472302260, "dur":60, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796512472302356, "dur":1807, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/System.Configuration.dll" }}
+,{ "pid":12345, "tid":1, "ts":1796512472304324, "dur":56, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796512472304418, "dur":1823, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/System.ComponentModel.Composition.dll" }}
+,{ "pid":12345, "tid":1, "ts":1796512472306336, "dur":63, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796512472306435, "dur":1535, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/Mono.Security.dll" }}
+,{ "pid":12345, "tid":1, "ts":1796512472308050, "dur":50, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796512472308134, "dur":1974, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/netstandard.dll" }}
+,{ "pid":12345, "tid":1, "ts":1796512472310185, "dur":78, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796512472310300, "dur":1504, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/Unity.VisualScripting.Antlr3.Runtime.dll" }}
+,{ "pid":12345, "tid":1, "ts":1796512472311933, "dur":57, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796512472312027, "dur":2860, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/Unity.VisualScripting.Flow.dll" }}
+,{ "pid":12345, "tid":1, "ts":1796512472314998, "dur":54, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796512472315091, "dur":2614, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/Unity.VisualScripting.State.dll" }}
+,{ "pid":12345, "tid":1, "ts":1796512472317831, "dur":53, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796512472317916, "dur":2161, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/Unity.VisualScripting.Core.dll" }}
+,{ "pid":12345, "tid":1, "ts":1796512472320228, "dur":50, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796512472320311, "dur":1909, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/Unity.TextMeshPro.dll" }}
+,{ "pid":12345, "tid":1, "ts":1796512472322298, "dur":52, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796512472322385, "dur":1630, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.UI.dll" }}
+,{ "pid":12345, "tid":1, "ts":1796512472324193, "dur":52, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796512472325742, "dur":6939, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796512472324280, "dur":8419, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/Unity.InputSystem.ForUI.dll" }}
+,{ "pid":12345, "tid":1, "ts":1796512472332852, "dur":96, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796512472336422, "dur":151, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796512472333143, "dur":3473, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/Unity.Timeline.dll" }}
+,{ "pid":12345, "tid":1, "ts":1796512472336699, "dur":104, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796512472365278, "dur":973, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796512472336833, "dur":29811, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.dll" }}
+,{ "pid":12345, "tid":1, "ts":1796512472366805, "dur":61, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796512472366877, "dur":162, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796512472390388, "dur":198, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796512472367045, "dur":23588, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.UnityCurlModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1796512472390817, "dur":58, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796512472393201, "dur":97, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796512472390911, "dur":2511, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.TextCoreFontEngineModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1796512472393536, "dur":57, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796512472393629, "dur":2019, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.TerrainPhysicsModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1796512472395780, "dur":56, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796512472395872, "dur":3649, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.TerrainModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1796512472399658, "dur":54, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796512472399757, "dur":1660, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.TLSModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1796512472401583, "dur":66, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796512472403159, "dur":113, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796512472401684, "dur":1671, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.SubsystemsModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1796512472403445, "dur":58, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796512472404936, "dur":72, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796512472403538, "dur":1486, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.SubstanceModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1796512472405178, "dur":53, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796512472426732, "dur":172, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796512472405266, "dur":21755, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.StreamingModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1796512472427144, "dur":835, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796512472427993, "dur":809, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796512472428809, "dur":3425, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1796512472432334, "dur":57, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796512472432429, "dur":3094, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.ProfilerModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1796512472435670, "dur":55, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796512472435736, "dur":196, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796512472436001, "dur":2269, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.Physics2DModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1796512472438723, "dur":86, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796512472438821, "dur":80, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796512472438907, "dur":1825, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.ParticleSystemModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1796512472440897, "dur":61, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796512472442798, "dur":58, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796512472440995, "dur":1894, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.NVIDIAModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1796512472443061, "dur":56, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796512472443147, "dur":92, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796512472443272, "dur":1541, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.LocalizationModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1796512472444990, "dur":61, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796512472445121, "dur":1657, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.JSONSerializeModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1796512472446906, "dur":54, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796512472446995, "dur":2800, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.InputModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1796512472449911, "dur":64, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796512472490935, "dur":667, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796512472450019, "dur":41596, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.InputLegacyModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1796512472491816, "dur":56, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796512472494216, "dur":114, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796512472491908, "dur":2455, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.DSPGraphModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1796512472494467, "dur":209, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796512472497480, "dur":180, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796512472494745, "dur":2989, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.ContentLoadModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1796512472498625, "dur":92, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796512472498730, "dur":86, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796512472523957, "dur":50, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796512472498822, "dur":25371, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.ClusterRendererModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1796512472524291, "dur":58, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796512472524360, "dur":125, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796512472532042, "dur":64, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796512472524490, "dur":7716, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.ARModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1796512472532296, "dur":117, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.22f1\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\win64_player_nondevelopment_mono\\UnityPlayer.dll" }}
+,{ "pid":12345, "tid":1, "ts":1796512472532294, "dur":121, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/UnityPlayer.dll" }}
+,{ "pid":12345, "tid":1, "ts":1796512472586844, "dur":223, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796512472532495, "dur":54602, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/UnityPlayer.dll" }}
+,{ "pid":12345, "tid":1, "ts":1796512472587229, "dur":113908, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1796512472041769, "dur":50522, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1796512472092299, "dur":13981, "ph":"X", "name": "CheckDagSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1796512472106347, "dur":102, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1796512472106483, "dur":195, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\PlayerDataCache\\Win64\\Data\\boot.config" }}
+,{ "pid":12345, "tid":2, "ts":1796512472106686, "dur":4154, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\PlayerDataCache\\Win64\\Data\\RuntimeInitializeOnLoads.json" }}
+,{ "pid":12345, "tid":2, "ts":1796512472110842, "dur":156, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\PlayerDataCache\\Win64\\Data\\ScriptingAssemblies.json" }}
+,{ "pid":12345, "tid":2, "ts":1796512472111053, "dur":1105, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.22f1\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\mono\\Managed\\UnityEngine.AssetBundleModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1796512472112625, "dur":296, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\Khalid\\Button That Launches the World Ending Nuke\\Library\\Bee\\PlayerScriptAssemblies\\Assembly-CSharp.dll" }}
+,{ "pid":12345, "tid":2, "ts":1796512472113447, "dur":443, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\Khalid\\Button That Launches the World Ending Nuke\\Library\\Bee\\PlayerScriptAssemblies\\Unity.Timeline.dll" }}
+,{ "pid":12345, "tid":2, "ts":1796512472113892, "dur":2281, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\Khalid\\Button That Launches the World Ending Nuke\\Library\\Bee\\PlayerScriptAssemblies\\Unity.InputSystem.dll" }}
+,{ "pid":12345, "tid":2, "ts":1796512472116176, "dur":169, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\Khalid\\Button That Launches the World Ending Nuke\\Library\\Bee\\PlayerScriptAssemblies\\Unity.InputSystem.ForUI.dll" }}
+,{ "pid":12345, "tid":2, "ts":1796512472116347, "dur":570, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\Khalid\\Button That Launches the World Ending Nuke\\Library\\Bee\\PlayerScriptAssemblies\\UnityEngine.UI.dll" }}
+,{ "pid":12345, "tid":2, "ts":1796512472116920, "dur":827, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\Khalid\\Button That Launches the World Ending Nuke\\Library\\Bee\\PlayerScriptAssemblies\\Unity.TextMeshPro.dll" }}
+,{ "pid":12345, "tid":2, "ts":1796512472117749, "dur":1799, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\Khalid\\Button That Launches the World Ending Nuke\\Library\\Bee\\PlayerScriptAssemblies\\Unity.VisualScripting.Core.dll" }}
+,{ "pid":12345, "tid":2, "ts":1796512472119551, "dur":247, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\Khalid\\Button That Launches the World Ending Nuke\\Library\\Bee\\PlayerScriptAssemblies\\Unity.VisualScripting.State.dll" }}
+,{ "pid":12345, "tid":2, "ts":1796512472119800, "dur":901, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\Khalid\\Button That Launches the World Ending Nuke\\Library\\Bee\\PlayerScriptAssemblies\\Unity.VisualScripting.Flow.dll" }}
+,{ "pid":12345, "tid":2, "ts":1796512472106481, "dur":14498, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"AddBootConfigGUID Library/Bee/artifacts/WinPlayerBuildProgram/boot.config" }}
+,{ "pid":12345, "tid":2, "ts":1796512472121354, "dur":187, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1796512472688645, "dur":303, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1796512472122430, "dur":566619, "ph":"X", "name": "AddBootConfigGUID",  "args": { "detail":"Library/Bee/artifacts/WinPlayerBuildProgram/boot.config" }}
+,{ "pid":12345, "tid":2, "ts":1796512472699259, "dur":235, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\boot.config" }}
+,{ "pid":12345, "tid":2, "ts":1796512472699258, "dur":237, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/boot.config" }}
+,{ "pid":12345, "tid":2, "ts":1796512472699536, "dur":1510, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/boot.config" }}
+,{ "pid":12345, "tid":3, "ts":1796512472041988, "dur":50492, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796512472092481, "dur":1685, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796512472094167, "dur":1515, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796512472095683, "dur":544, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796512472096228, "dur":10168, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796512472106429, "dur":160, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.22f1\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\win64_player_nondevelopment_mono\\UnityCrashHandler64.exe" }}
+,{ "pid":12345, "tid":3, "ts":1796512472106398, "dur":193, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/UnityCrashHandler64.exe" }}
+,{ "pid":12345, "tid":3, "ts":1796512472106592, "dur":56, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796512472107482, "dur":63841, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/UnityCrashHandler64.exe" }}
+,{ "pid":12345, "tid":3, "ts":1796512472171889, "dur":139, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/MonoBleedingEdge/etc/mono/config" }}
+,{ "pid":12345, "tid":3, "ts":1796512472176558, "dur":163, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796512472172482, "dur":4294, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/MonoBleedingEdge/etc/mono/config" }}
+,{ "pid":12345, "tid":3, "ts":1796512472176863, "dur":129, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.22f1\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\win64_player_nondevelopment_mono\\MonoBleedingEdge\\etc\\mono\\4.5\\web.config" }}
+,{ "pid":12345, "tid":3, "ts":1796512472176861, "dur":133, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/MonoBleedingEdge/etc/mono/4.5/web.config" }}
+,{ "pid":12345, "tid":3, "ts":1796512472176995, "dur":60, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796512472177501, "dur":1907, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/MonoBleedingEdge/etc/mono/4.5/web.config" }}
+,{ "pid":12345, "tid":3, "ts":1796512472179492, "dur":863, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/MonoBleedingEdge/etc/mono/4.5/settings.map" }}
+,{ "pid":12345, "tid":3, "ts":1796512472180356, "dur":53, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796512472180421, "dur":240, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796512472180753, "dur":13332, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/MonoBleedingEdge/etc/mono/4.5/settings.map" }}
+,{ "pid":12345, "tid":3, "ts":1796512472194163, "dur":122, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/MonoBleedingEdge/etc/mono/4.0/settings.map" }}
+,{ "pid":12345, "tid":3, "ts":1796512472196231, "dur":14237, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796512472194548, "dur":15935, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/MonoBleedingEdge/etc/mono/4.0/settings.map" }}
+,{ "pid":12345, "tid":3, "ts":1796512472216032, "dur":19626, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/MonoBleedingEdge/etc/mono/2.0/settings.map" }}
+,{ "pid":12345, "tid":3, "ts":1796512472235661, "dur":143, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796512472235820, "dur":312, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796512472250256, "dur":15534, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796512472236141, "dur":29665, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/MonoBleedingEdge/etc/mono/2.0/settings.map" }}
+,{ "pid":12345, "tid":3, "ts":1796512472265933, "dur":52, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796512472275830, "dur":191, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796512472266168, "dur":9947, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/System.dll" }}
+,{ "pid":12345, "tid":3, "ts":1796512472276219, "dur":160, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796512472276390, "dur":104, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796512472276499, "dur":2554, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/System.Transactions.dll" }}
+,{ "pid":12345, "tid":3, "ts":1796512472281411, "dur":306, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796512472279231, "dur":2504, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/System.Security.dll" }}
+,{ "pid":12345, "tid":3, "ts":1796512472281837, "dur":51, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796512472281924, "dur":2628, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/System.Runtime.Serialization.dll" }}
+,{ "pid":12345, "tid":3, "ts":1796512472284653, "dur":57, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796512472286374, "dur":178, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796512472284745, "dur":1823, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/System.Numerics.dll" }}
+,{ "pid":12345, "tid":3, "ts":1796512472286667, "dur":53, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796512472286755, "dur":2231, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/System.Net.Http.dll" }}
+,{ "pid":12345, "tid":3, "ts":1796512472289076, "dur":54, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796512472289167, "dur":1778, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/System.IO.Compression.FileSystem.dll" }}
+,{ "pid":12345, "tid":3, "ts":1796512472324644, "dur":8824, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796512472291152, "dur":42330, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/System.Drawing.dll" }}
+,{ "pid":12345, "tid":3, "ts":1796512472376859, "dur":59, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796512472333783, "dur":43196, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/Assembly-CSharp.dll" }}
+,{ "pid":12345, "tid":3, "ts":1796512472377119, "dur":107, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796512472382518, "dur":54, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796512472377232, "dur":5358, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.UIElementsModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1796512472382804, "dur":58, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796512472421743, "dur":772, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796512472382898, "dur":39630, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.TextRenderingModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1796512472422622, "dur":207, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796512472422840, "dur":103, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796512472424874, "dur":51, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796512472422948, "dur":1990, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.SpriteMaskModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1796512472425017, "dur":52, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796512472428130, "dur":607, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796512472425098, "dur":3683, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.ScreenCaptureModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1796512472428879, "dur":51, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796512472433009, "dur":74, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796512472428963, "dur":4148, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.PropertiesModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1796512472433226, "dur":88, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796512472435686, "dur":82, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796512472433358, "dur":2421, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.PhysicsModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1796512472435914, "dur":136, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796512472481085, "dur":239, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796512472436054, "dur":45383, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.PerformanceReportingModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1796512472481548, "dur":66, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796512472481690, "dur":2301, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.GIModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1796512472491011, "dur":64, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796512472491089, "dur":556, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796512472491652, "dur":1850, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.DirectorModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1796512472493582, "dur":52, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796512472493645, "dur":62, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796512472497797, "dur":995, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796512472493712, "dur":5094, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.CoreModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1796512472498940, "dur":60, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796512472499035, "dur":1683, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.ClusterInputModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1796512472500883, "dur":59, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796512472500981, "dur":2028, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.ClothModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1796512472503198, "dur":56, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796512472503319, "dur":1529, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.AudioModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1796512472505120, "dur":54, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796512472507733, "dur":191, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796512472505212, "dur":2739, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.AssetBundleModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1796512472508100, "dur":58, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796512472508170, "dur":339, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796512472508515, "dur":3560, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.AnimationModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1796512472512319, "dur":56, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796512472512386, "dur":125, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796512472550351, "dur":729, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796512472512517, "dur":38612, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.AccessibilityModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1796512472551231, "dur":104, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796512472551340, "dur":6552, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/sharedassets0.resource" }}
+,{ "pid":12345, "tid":3, "ts":1796512472558070, "dur":53, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796512472558150, "dur":2326, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/ScriptingAssemblies.json" }}
+,{ "pid":12345, "tid":3, "ts":1796512472560688, "dur":67, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796512472560803, "dur":1705, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/RuntimeInitializeOnLoads.json" }}
+,{ "pid":12345, "tid":3, "ts":1796512472562650, "dur":62, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796512472562717, "dur":2953, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/resources.assets.resS" }}
+,{ "pid":12345, "tid":3, "ts":1796512472568218, "dur":95, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796512472565823, "dur":2593, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/level0.resS" }}
+,{ "pid":12345, "tid":3, "ts":1796512472568533, "dur":367, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796512472572415, "dur":225, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796512472568946, "dur":3707, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/globalgamemanagers.assets.resS" }}
+,{ "pid":12345, "tid":3, "ts":1796512472572769, "dur":128484, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472041831, "dur":50472, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472092312, "dur":1474, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472093787, "dur":1478, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472095265, "dur":1983, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472097249, "dur":9048, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472106336, "dur":8677, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472115015, "dur":306, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"WriteText Library/Bee/artifacts/WinPlayerBuildProgram/Data/app.info" }}
+,{ "pid":12345, "tid":4, "ts":1796512472115329, "dur":68320, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472183662, "dur":281, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472186200, "dur":276, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472184520, "dur":1972, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/app.info" }}
+,{ "pid":12345, "tid":4, "ts":1796512472186511, "dur":197, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.22f1\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\win64_player_nondevelopment_mono\\MonoBleedingEdge\\etc\\mono\\4.5\\machine.config" }}
+,{ "pid":12345, "tid":4, "ts":1796512472186509, "dur":200, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/MonoBleedingEdge/etc/mono/4.5/machine.config" }}
+,{ "pid":12345, "tid":4, "ts":1796512472189474, "dur":243, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472186794, "dur":2941, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/MonoBleedingEdge/etc/mono/4.5/machine.config" }}
+,{ "pid":12345, "tid":4, "ts":1796512472189884, "dur":141, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/MonoBleedingEdge/etc/mono/4.5/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":4, "ts":1796512472190339, "dur":190, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472192008, "dur":216, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472190574, "dur":1680, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/MonoBleedingEdge/etc/mono/4.5/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":4, "ts":1796512472192383, "dur":124, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.22f1\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\win64_player_nondevelopment_mono\\MonoBleedingEdge\\etc\\mono\\4.0\\web.config" }}
+,{ "pid":12345, "tid":4, "ts":1796512472192381, "dur":127, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/MonoBleedingEdge/etc/mono/4.0/web.config" }}
+,{ "pid":12345, "tid":4, "ts":1796512472192509, "dur":57, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472193067, "dur":1755, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/MonoBleedingEdge/etc/mono/4.0/web.config" }}
+,{ "pid":12345, "tid":4, "ts":1796512472194903, "dur":119, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.22f1\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\win64_player_nondevelopment_mono\\MonoBleedingEdge\\etc\\mono\\4.0\\machine.config" }}
+,{ "pid":12345, "tid":4, "ts":1796512472194901, "dur":122, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/MonoBleedingEdge/etc/mono/4.0/machine.config" }}
+,{ "pid":12345, "tid":4, "ts":1796512472196774, "dur":12419, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472195120, "dur":14135, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/MonoBleedingEdge/etc/mono/4.0/machine.config" }}
+,{ "pid":12345, "tid":4, "ts":1796512472209370, "dur":150, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/MonoBleedingEdge/etc/mono/4.0/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":4, "ts":1796512472209527, "dur":53, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472209624, "dur":123, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472209754, "dur":4609, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/MonoBleedingEdge/etc/mono/4.0/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":4, "ts":1796512472214483, "dur":145, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.22f1\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\win64_player_nondevelopment_mono\\MonoBleedingEdge\\etc\\mono\\2.0\\web.config" }}
+,{ "pid":12345, "tid":4, "ts":1796512472214481, "dur":148, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/MonoBleedingEdge/etc/mono/2.0/web.config" }}
+,{ "pid":12345, "tid":4, "ts":1796512472214631, "dur":56, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472214696, "dur":115, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472217158, "dur":145, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472215472, "dur":1854, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/MonoBleedingEdge/etc/mono/2.0/web.config" }}
+,{ "pid":12345, "tid":4, "ts":1796512472217440, "dur":177, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/MonoBleedingEdge/etc/mono/2.0/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":4, "ts":1796512472217619, "dur":60, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472217689, "dur":98, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472286198, "dur":375, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472217792, "dur":68869, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/MonoBleedingEdge/etc/mono/2.0/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":4, "ts":1796512472286905, "dur":53, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472286969, "dur":94, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472289736, "dur":180, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472287068, "dur":2940, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/System.IO.Compression.dll" }}
+,{ "pid":12345, "tid":4, "ts":1796512472290179, "dur":1713, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/System.EnterpriseServices.dll" }}
+,{ "pid":12345, "tid":4, "ts":1796512472291974, "dur":203, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472292213, "dur":2949, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/System.Data.dll" }}
+,{ "pid":12345, "tid":4, "ts":1796512472295250, "dur":65, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472295351, "dur":1484, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/System.Data.DataSetExtensions.dll" }}
+,{ "pid":12345, "tid":4, "ts":1796512472296925, "dur":55, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472296990, "dur":107, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472300495, "dur":59, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472297104, "dur":3480, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/System.Core.dll" }}
+,{ "pid":12345, "tid":4, "ts":1796512472326450, "dur":454, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472326951, "dur":5906, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472336442, "dur":282, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472332864, "dur":3873, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/Unity.InputSystem.dll" }}
+,{ "pid":12345, "tid":4, "ts":1796512472336884, "dur":55, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472337000, "dur":1923, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.XRModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1796512472339055, "dur":55, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472340537, "dur":76, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472339147, "dur":1482, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.WindModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1796512472340742, "dur":55, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472343046, "dur":50, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472340832, "dur":2357, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.VirtualTexturingModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1796512472343333, "dur":54, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472343426, "dur":1515, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.VideoModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1796512472345075, "dur":54, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472345197, "dur":2675, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.VehiclesModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1796512472348007, "dur":56, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472348075, "dur":524, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472348607, "dur":1833, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.VRModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1796512472350546, "dur":56, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472350637, "dur":2081, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.VFXModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1796512472352847, "dur":58, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472352941, "dur":1593, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.UnityWebRequestWWWModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1796512472354629, "dur":99, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472354812, "dur":1625, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.UnityWebRequestTextureModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1796512472356590, "dur":55, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472358315, "dur":651, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472356682, "dur":2385, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.UnityWebRequestModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1796512472359154, "dur":55, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472359247, "dur":1669, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.UnityWebRequestAudioModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1796512472361058, "dur":66, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472365554, "dur":544, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472361161, "dur":5019, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.UnityWebRequestAssetBundleModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1796512472366275, "dur":56, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472366342, "dur":99, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472366447, "dur":1672, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.UnityTestProtocolModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1796512472368225, "dur":71, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472368309, "dur":72, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472368410, "dur":1738, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.UnityConnectModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1796512472370329, "dur":56, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472370422, "dur":1513, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.UnityAnalyticsModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1796512472372083, "dur":65, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472372213, "dur":1494, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.UnityAnalyticsCommonModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1796512472373873, "dur":61, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472373970, "dur":1716, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.UmbraModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1796512472375765, "dur":55, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472375866, "dur":1473, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.UIModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1796512472382540, "dur":101, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472377566, "dur":5087, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.TilemapModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1796512472382870, "dur":157, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472422140, "dur":260, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472383060, "dur":39386, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.TextCoreTextEngineModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1796512472422588, "dur":58, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472424335, "dur":277, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472422682, "dur":2050, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.SpriteShapeModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1796512472424816, "dur":52, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472424879, "dur":175, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472460417, "dur":51, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472425059, "dur":35503, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.SharedInternalsModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1796512472460699, "dur":59, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472460770, "dur":237, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472464153, "dur":228, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472461013, "dur":3440, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.ImageConversionModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1796512472464539, "dur":56, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472464674, "dur":67, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472466622, "dur":272, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472464747, "dur":2164, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.IMGUIModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1796512472467061, "dur":55, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472469497, "dur":222, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472467152, "dur":2584, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.HotReloadModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1796512472469899, "dur":61, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472469996, "dur":1941, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.GridModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1796512472472065, "dur":60, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472487704, "dur":3839, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472472161, "dur":20089, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.GameCenterModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1796512472492386, "dur":13847, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472506282, "dur":256, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472508766, "dur":171, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472506545, "dur":2404, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.CrashReportingModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1796512472509057, "dur":53, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472509153, "dur":106, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472509265, "dur":3618, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.AndroidJNIModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1796512472525058, "dur":57, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472525128, "dur":146, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472526910, "dur":767, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472525280, "dur":2415, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Managed/UnityEngine.AIModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1796512472527791, "dur":74, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\PackageCache\\com.unity.collab-proxy@2.12.4\\Lib\\Editor\\TextMateSharp\\Onigwrap\\libonigwrap\\win-x64\\libonigwrap.dll" }}
+,{ "pid":12345, "tid":4, "ts":1796512472527789, "dur":78, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Plugins/x86_64/libonigwrap.dll" }}
+,{ "pid":12345, "tid":4, "ts":1796512472527869, "dur":59, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472527972, "dur":225, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472552741, "dur":2677, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Plugins/x86_64/libonigwrap.dll" }}
+,{ "pid":12345, "tid":4, "ts":1796512472555530, "dur":2409, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/sharedassets0.assets.resS" }}
+,{ "pid":12345, "tid":4, "ts":1796512472560733, "dur":157, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472558122, "dur":2816, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/sharedassets0.assets" }}
+,{ "pid":12345, "tid":4, "ts":1796512472563604, "dur":85, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472561278, "dur":2502, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/Resources/unity_builtin_extra" }}
+,{ "pid":12345, "tid":4, "ts":1796512472565808, "dur":355, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472563922, "dur":2271, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/resources.assets" }}
+,{ "pid":12345, "tid":4, "ts":1796512472566274, "dur":88, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796512472566366, "dur":3075, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/level0" }}
+,{ "pid":12345, "tid":4, "ts":1796512472569658, "dur":2177, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/globalgamemanagers.assets" }}
+,{ "pid":12345, "tid":4, "ts":1796512472571988, "dur":1687, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Khalid/Downloads/Confidential Game/Button That Launches the World Ending Nuke_Data/globalgamemanagers" }}
+,{ "pid":12345, "tid":4, "ts":1796512472573799, "dur":127442, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1796512472710583, "dur":4179, "ph":"X", "name": "ProfilerWriteOutput" }
+,
